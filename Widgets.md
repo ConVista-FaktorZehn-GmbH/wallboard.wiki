@@ -5,8 +5,8 @@
 ### usertext
 Shows a simple widget with a custom title and text
 * widget: usertext - required
-* title
-* text
+* title: optional
+* text: optional
 
 Example:
 ```JSON
@@ -21,8 +21,8 @@ Example:
 
 ### sonar.qualitygate
 * widget: sonar.qualitygate
-* name:
-* project:
+* name: optional
+* project: required
 
 Example:
 ```JSON
