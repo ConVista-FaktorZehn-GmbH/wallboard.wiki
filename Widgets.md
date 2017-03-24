@@ -7,6 +7,7 @@ Shows a simple widget with a custom title and text
 * widget: usertext - required
 * title
 * text
+
 Example:
 {
      "widget": "usertext",
