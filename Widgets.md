@@ -16,7 +16,7 @@ Example:
 
 ## SonarQube
 
-###sonar.qualitygate
+### sonar.qualitygate
 * widget: sonar.qualitygate
 * name:
 * project:
@@ -28,7 +28,7 @@ Example:
 	"project": "com:project1"
 }
 
-###sonar.metric
+### sonar.metric
 * widget: sonar.metric - required
 * name - optional
 * metric - required
@@ -44,12 +44,13 @@ Example:
      "project": "at.biac.offer:at.biac.offer.pom"
 }
 
-###sonar.issues
-Tabelle mit den Entwickern, denen Sonar-Issues zugewiesen worden sind. Die Spalten enthalten die Anzahl der verschieden schweren Fehler.
-Wer mindestens ein MAJOR Issue hat, wir als rot markiert. Die Reihenfolge der Zeilen wird durch Gewichtung der Issues berechnet.  
+### sonar.issues
+Tabelle mit den Entwickern, denen Sonar-Issues zugewiesen worden sind. Die Spalten enthalten die Anzahl der verschieden schweren Fehler. Wer mindestens ein MAJOR Issue hat, wir als rot markiert. Die Reihenfolge der Zeilen wird durch Gewichtung der Issues berechnet.
+
 * widget: sonar.issues - required
 * name - optional
 * project - required
+
 Example:
 {
      "widget": "sonar.issues",
@@ -57,7 +58,7 @@ Example:
      "project": "at.biac.offer:at.biac.offer.pom"
 }
 
-###sonar.newissues
+### sonar.newissues
 Visualisierung der nicht zugewiesenen SonarQube Issues für ein bestimmtes Projekt in den letzten n Tagen.
 Bei 0 wird es als grün angzeigt, bei nur MINOR oder INFO wird das widget dunkelgrün, sonst ist es rot. Beim Wert > 0 wird auch eine Liste der Files angezeigt, in der sich die Fehler befinden.
 
@@ -74,8 +75,8 @@ Example:
      "createdbefore": "7"
 }
 
-##Jenkins
-###jenkins.job
+## Jenkins
+### jenkins.job
 
 * widget: jenkins.job - required
 * name - optional
@@ -90,7 +91,7 @@ Example:
      "size": "large"
 }
 
-###jenkins.testreport
+### jenkins.testreport
 
 * widget: jenkins.testreport - required
 * name - optional
@@ -103,8 +104,8 @@ Example:
      "job": "Compile_Trunk"
 }
 
-##JIRA
-###jira.issue
+## JIRA
+### jira.issue
 Visualisierung der Anzahl von Jira-Issues für einen Filter. 
 
 * widget: jira.issue - required
@@ -118,7 +119,7 @@ Example:
      "filter": "15678"
 }
 
-###jira.issuecount
+### jira.issuecount
 Tabelle für die Anzahl der Issues pro Assignee oder FixVersion für einen bestimmten Filter. Die Issues können nach assignee oder fixversion gruppiert werden.
 (Da in JIRA kein group by Abfragen möglich sind, und die Reports mit dem REST API nicht zugriffbar sind, so besteht zur Zeit nicht die Möglichkeit die Issues nach ein beliebiges Feld zu gruppieren.)
 
@@ -139,7 +140,7 @@ Example:
      "minvalue": "1"
 }
 
-###jira.issuemilestones
+### jira.issuemilestones
 Meilensteine des Epic Issues für einen bestimmten Filter innerhalb der nächsten n Tagen. Es werden nur jene Meilensteine angezeigt die kein Actual Date haben.
 Tuppel, dessen Datum vergangen ist, werden rot markiert. Die Milestones werden aufsteigend sortiert.
 
@@ -168,7 +169,7 @@ Example:
      "confschemeid": 12470
 }
 
-###jira.issueprogress
+### jira.issueprogress
 Progressbar für die Fortschrittanzeige.
 
 * widget: jira.issueprogress - required
