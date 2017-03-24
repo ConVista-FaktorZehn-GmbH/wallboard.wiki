@@ -81,7 +81,7 @@ Example:
 
 * widget: jenkins.job - required
 * name - optional
-* job - required: Name der Branch in jenkins
+* job - required
 * size - required: large/small
 
 Example:
@@ -96,7 +96,7 @@ Example:
 
 * widget: jenkins.testreport - required
 * name - optional
-* job - required: Name der Branch in jenkins
+* job - required
 
 Example:
 {
